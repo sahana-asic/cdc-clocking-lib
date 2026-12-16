@@ -1,0 +1,15 @@
+# simulation outputs
+sim/*.vvp
+sim/*.vcd
+sim/*.fst
+*.out
+obj_dir/
+# Vivado
+.Xil/
+*.jou
+*.log
+*.str
+vivado*/
+# editors
+*.swp
+.vscode/
