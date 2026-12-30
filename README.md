@@ -9,9 +9,9 @@ Synthesizable SystemVerilog building blocks for **clock domain crossing (CDC)** 
 | Module | What it does | Status |
 |---|---|---|
 | `sync_2ff` | N-stage flip-flop synchronizer for single-bit level signals | ✅ Done |
-| `pulse_sync` | Transfers a 1-cycle pulse across clocks (toggle → sync → edge detect) | ⬜ TODO |
-| `handshake_sync` | Multi-bit transfer with a 4-phase req/ack handshake | ⬜ TODO |
-| `fifo_mem` | Dual-port, dual-clock memory | ⬜ TODO |
+| `pulse_sync` | Transfers a 1-cycle pulse across clocks (toggle → sync → edge detect) | ✅ Done |
+| `handshake_sync` | Multi-bit transfer with a 4-phase req/ack handshake | ✅ Done |
+| `fifo_mem` | Dual-port, dual-clock memory | ✅ Done |
 | `async_fifo` | Asynchronous FIFO with Gray-coded pointers, almost-full/empty flags | ⬜ TODO |
 | `glitch_free_clk_mux` | Glitch-free switch between two asynchronous clocks | ⬜ TODO |
 | `clk_div_odd` | Odd clock divider (÷N) with 50% duty cycle | ⬜ TODO |
